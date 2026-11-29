@@ -68,18 +68,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=roshini-raman&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-raman&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🎯 My Goals
 
 - Become a skilled software developer.

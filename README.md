@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-Student-0078D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Software-Development-36BCF7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SIH-Project-blue?style=for-the-badge" />
+  
 </p>
 
 ---

@@ -86,16 +86,6 @@ Python | AI | Machine Learning | OCR | Computer Vision
 
 ---
 
-### 🔷 2. Java Programming Practice
-
-- Practising Java programming.
-- Exploring Object-Oriented Programming.
-- Improving logical thinking and problem-solving.
-
-🔗 Repository:
-https://github.com/roshini-raman/java-practices
-
----
 
 ## 📚 Currently Learning
 
